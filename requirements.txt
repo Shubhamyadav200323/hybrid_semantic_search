@@ -1,0 +1,7 @@
+flask
+sentence-transformers
+rank_bm25
+numpy
+pandas
+scikit-learn
+gunicorn

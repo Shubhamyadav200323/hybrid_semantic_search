@@ -1,0 +1,6 @@
+doc_id,language,title,body,timestamp,source
+D001,en,Climate change effects,"Rising sea levels are affecting coastal areas. Governments are planning adaptation measures.",2023-06-10,news.example.com
+D002,hi,जलवायु परिवर्तन,"समुद्र के स्तर में वृद्धि के कारण तटीय क्षेत्रों पर प्रभाव पड़ रहा है। स्थानीय समुदाय तैयारियाँ कर रहे हैं।",2023-07-01,news.example.in
+D003,es,Cambios climáticos,"El aumento del nivel del mar está afectando las zonas costeras. Se están implementando políticas.",2023-05-20,noticias.example.es
+D004,en,Market News,"Tech stocks rallied today after the earnings report showed higher-than-expected growth.",2023-09-01,finance.example.com
+D005,hi,बाज़ार समाचार,"कंपनी के परिणामों के बाद टेक स्टॉक्स में तेजी आई, निवेशकों ने सकारात्मक प्रतिक्रिया दी।",2023-09-02,finance.example.in
